@@ -1,5 +1,5 @@
 /*
-    5. Write a program which display addition of digits of element from singly linear linked list.
+    1. Write a program which display addition of digits of element from singly linear linked list.
     Function Prototype :
     int SumDigit( PNODE Head);
     Input linked list : |110|->|230|->|20|->|240|->|640|
