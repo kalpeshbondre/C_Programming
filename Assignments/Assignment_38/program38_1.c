@@ -1,9 +1,13 @@
 /*
-    1. Write a program which display addition of digits of element from singly linear linked list.
-    Function Prototype :
-    int SumDigit( PNODE Head);
-    Input linked list : |110|->|230|->|20|->|240|->|640|
-    Output :   2   5   2   6   10
+    1. Write a program which reverse each element of singly linked list.
+
+Function Prototype :
+
+void Reverse (PNODE Head);
+
+Input linked list: |11|->|28|->|17|->|41|->|6|->|89|
+
+Output: |11|->|82|->|71|->|14|->|6|->|98|
 */
 
 ////////////////////////////////////////////////////////////////////////////
